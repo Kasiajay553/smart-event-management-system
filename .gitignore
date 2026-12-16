@@ -1,0 +1,23 @@
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Java / Maven
+backend/target/
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+
+# Local Secrets
+**/application-local.properties
+frontend/.env
